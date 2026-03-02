@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Weight Tracker</string>
+    <!-- Login Screen -->
+    <string name="login_title">Weight Tracker</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Create New Account</string>
+
+    <!-- Grid Screen -->
+    <string name="header_date">Date</string>
+    <string name="header_weight">Weight</string>
+    <string name="header_action">Action</string>
+    <string name="fab_add_weight">Add Weight</string>
+    <string name="delete_row_desc">Delete Row</string>
+</resources>
