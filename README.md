@@ -9,6 +9,7 @@ The Weight Tracker app was designed to provide users with a simple and intuitive
 The app required a Login/Registration screen to ensure data privacy, and a main Grid screen to display the logged weights in an organized manner. A pop-up dialog was also necessary for adding or editing entries without navigating away from the main view. The UI design kept users in mind by using a clean, minimalist layout with clear typography, intuitive icons, and consistent spacing. The designs were successful because they minimized cognitive load, allowing users to quickly log their data and view their progress without being overwhelmed by unnecessary features.
 
 **How did you approach the process of coding your app? What techniques or strategies did you use? How could those techniques or strategies be applied in the future?**
+
 I approached the coding process by breaking the project down into manageable components: UI layout, database setup, and activity logic. I used separation of concerns, isolating the data layer (SQLite database helper) from the presentation layer (Activities and Adapters). I also utilized RecyclerView for efficient list rendering. These strategies of modular design are fundamental and can be applied to future projects to ensure code is maintainable, scalable, and easier to debug.
 
 **How did you test to ensure your code was functional? Why is this process important, and what did it reveal?**
